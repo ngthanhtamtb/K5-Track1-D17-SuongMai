@@ -92,16 +92,19 @@
 | --- | --- | --- | --- |
 | Minh *(phỏng vấn bởi Lê Tuấn Đạt `2A202603949`)* | *"Tối thứ Sáu tầm 8 giờ 40, mình mở laptop ra làm việc khác, thấy file bài trên màn hình mới nhớ là chưa nộp... Tầm 7–8 phút. Lâu nhất là đoạn lướt ảnh. Mấy tấm nhìn giống nhau nên mình phải bấm vào từng tấm để đọc... Lúc gửi xong là 9 giờ 06. Hệ thống báo nộp muộn."* | Khi đang vội, Minh chỉ kịp chụp màn hình tin nhắn Zalo rồi quên bẵng không xem lại; ảnh bị chìm giữa ảnh slide làm mất 7–8 phút tìm và gây hậu quả thật (trễ deadline 6 phút). | **Ủng hộ Giả thuyết A** (đầu việc lưu vội bằng ảnh chụp bị chìm, không rà lại và gây trễ việc). |
 | Minh *(phỏng vấn bởi Lê Tuấn Đạt `2A202603949`)* | *"Hôm Chủ nhật mình tự nhắn vào Zalo để nhớ đóng tiền điện. Sau đó mình đặt thêm báo thức lúc 7 giờ tối... mình đặt tên là 'đóng tiền điện'. Tin nhắn Zalo thì mình chỉ để mã khách hàng thôi."* | Khi không quá vội, Minh tự xoay xở hiệu quả bằng cách tách nơi lưu dữ liệu (Zalo) và công cụ nhắc giờ (báo thức điện thoại), không cần app ghi chú riêng. | **Ủng hộ 1 phần Giả thuyết B** (việc rải ở Zalo + báo thức; tự xoay xở được khi kịp đặt nhắc). |
-| *(Interview 2 — Đỗ Thanh Mai)* | "..." | ... | ... |
+| Nguyễn Huy Tấn *(phỏng vấn bởi Đỗ Thanh Mai `2A202603862`)* | *"Mình sẽ mở điện thoại và ghi chú vào điện thoại. Nếu mà lúc đó mình dùng laptop hoặc máy tính thì mình sẽ ghi vào ứng dụng Obsidian."* / *"Cũng nhanh thôi. Thường thì mình mở ứng dụng ghi chú ra thì nó sẽ hiện lên trang đầu của mình."* / *"Có lúc mình rảnh ra thì mình sẽ mở lại..."* | Ghi ý cần tìm hiểu trên lớp vào điện thoại hoặc Obsidian tuỳ thiết bị đang cầm; tìm lại rất nhanh vì ghi chú hiện ở trang đầu. Không có lịch/nhắc rà lại — chỉ mở lại khi rảnh hoặc khi điều chưa hiểu còn "lởn vởn" trong đầu. Chưa kể được lần nào bị quên/sót. | **Bác bỏ 1 phần A, ủng hộ 1 phần B** (không khó tìm, cách hiện tại có vẻ đủ dùng; nhưng xác nhận không có thói quen rà lại cố định — rủi ro sót chưa có bằng chứng). |
 | Trịnh Gia Huy `2A202603924` *(phỏng vấn bởi Nguyễn Thành Tâm `2A202603933`)* | *"Thường thì mình không mất nhiều thời gian lắm bởi vì nó sẽ hiển thị theo từng ngày."* / *"Có, bởi vì khi công việc nó... task nó kéo dài từng ngày ấy. Mình không note kỹ là mình hay thường bị quên hoặc bị miss các task."* | Người tham gia tìm lại trong "Tin nhắn của tôi" (Zalo/Messenger) rất nhanh nhờ hiển thị theo ngày, nhưng vẫn bị miss task khi task kéo dài qua nhiều ngày do note sơ sài và lên Google Calendar *"theo cảm hứng"*. | **Bác bỏ 1 phần A, ủng hộ 1 phần B** (không khó tìm tin nhắn; việc phân tán sang Docs/Track doc/Calendar và bị miss vì task dài ngày + note thiếu chi tiết). |
 
 ### Các insight chính (1–3 insight)
-1. **Insight 1:** *(Điền sau khi đối chiếu ít nhất 2 cuộc phỏng vấn, kèm trích dẫn nguyên văn)*
-2. **Insight 2:** ...
+1. **Insight 1 — "Tìm lại" không phải nút thắt khi chỗ lưu là chữ, hiển thị theo thời gian:** 2/3 người (Huy, Tấn) tìm lại rất nhanh — *"nó sẽ hiển thị theo từng ngày"* (Huy), *"mở ứng dụng ghi chú ra thì nó sẽ hiện lên trang đầu"* (Tấn). Chỉ Minh mất 7–8 phút, và đó là khi đầu việc nằm trong **ảnh chụp màn hình** lẫn giữa ảnh slide: *"Mấy tấm nhìn giống nhau nên mình phải bấm vào từng tấm để đọc"*. → Nỗi đau lục tìm tập trung ở dạng lưu khó đọc lướt (ảnh), không phải ghi chú chữ nói chung.
+2. **Insight 2 — Không ai có thói quen rà lại cố định; việc được nhớ ra nhờ trí nhớ, tình cờ hoặc báo thức tự đặt:** Minh chỉ nhớ ra khi *"thấy file bài trên màn hình"* lúc 20:40 → trễ hạn; Tấn mở lại *"lúc rảnh"* khi điều chưa hiểu còn trong đầu; Huy lên Calendar *"theo cảm hứng"* và *"hay thường bị quên hoặc bị miss các task"*. Khi kịp đặt nhắc (Minh đặt báo thức "đóng tiền điện") thì không sót. → Pain thật nằm ở **thiếu điểm nhắc/rà lại đúng lúc**, nhất là với việc có hạn hoặc kéo dài nhiều ngày.
+3. **Insight 3 — Đầu việc phân mảnh theo kênh/thiết bị, phần lớn nằm ngoài một app ghi chú duy nhất:** Zalo "Tin nhắn của tôi", ảnh chụp, báo thức (Minh); tin nhắn tự gửi, Docs, Google Calendar (Huy); app ghi chú điện thoại + Obsidian trên laptop (Tấn).
 
 ### Kết luận về giả thuyết & điều còn chưa biết (kiểm tiếp ở Ngày 19)
-- **Đối chiếu Giả thuyết A vs B:** *(Không kết luận "đã validated" chỉ sau 3 cuộc phỏng vấn — nêu rõ tín hiệu đang nghiêng về đâu và còn thiếu gì).*
-- **Điều bất ngờ / cần kiểm chứng tiếp ở Ngày 19:** ...
+- **Đối chiếu Giả thuyết A vs B:** Tín hiệu **chia đôi**, chưa thể kết luận sau 3 cuộc phỏng vấn ngắn. Phần "khó lục tìm" của A **yếu** (chỉ 1/3 người, và gắn với ảnh chụp); phần "không rà lại đúng lúc → sót/trễ" của A **có tín hiệu** (Minh trễ hạn 6 phút; Huy tự nhận hay miss task). Đồng thời B được ủng hộ ở chỗ đầu việc rải nhiều kênh và người dùng đã có workaround (báo thức, Calendar, ghi chú hiện trang đầu). Còn thiếu: số lần sót/trễ cụ thể trong 7 ngày, hậu quả đo được, và bằng chứng từ người không thuộc nhóm sinh viên. Lưu ý 2/3 buổi chưa hỏi câu sàng lọc 7 ngày → độ tin cậy thấp.
+- **Điều bất ngờ / cần kiểm chứng tiếp ở Ngày 19:**
+  - Bất ngờ: tìm lại ghi chú chữ gần như không tốn công; nỗi đau nằm ở ảnh chụp và ở việc *nhớ ra đúng lúc*, không phải ở việc *tìm*.
+  - Kiểm chứng tiếp: (1) Trong 7 ngày qua, có bao nhiêu đầu việc đã ghi mà không làm/trễ, và chúng nằm ở kênh nào? (2) Ảnh chụp màn hình có phải dạng lưu gây sót nhiều nhất không? (3) Với người đã dùng báo thức/Calendar, khi nào họ *không* kịp đặt nhắc?
 
 ---
 
@@ -110,9 +113,9 @@
 *(Mỗi thành viên trả lời 3 ý ở Chặng 4: (1) Thấy được điều gì mới, (2) Chỗ nào đã dẫn dắt hoặc bỏ lỡ tín hiệu, (3) Lần sau sẽ đổi gì)*
 
 ### Đỗ Thanh Mai - 2A202603862
-1. **Điều mới nhận ra:** ...
-2. **Chỗ đã dẫn dắt / bỏ lỡ tín hiệu:** ...
-3. **Lần sau sẽ thay đổi:** ...
+1. **Điều mới nhận ra:** Mình giả định người dùng sẽ vất vả lục tìm ghi chú, nhưng bạn Tấn tìm lại *"cũng nhanh thôi"* vì ghi chú luôn hiện ở trang đầu. Điều đáng chú ý hơn là việc xem lại **hoàn toàn dựa vào trí nhớ** — chỉ mở lại khi điều chưa hiểu còn trong đầu — và ghi chú bị chia theo thiết bị (điện thoại vs. Obsidian trên laptop).
+2. **Chỗ đã dẫn dắt / bỏ lỡ tín hiệu:** Câu đầu tiên mình hỏi về *"một ngày bình thường"* thay vì neo vào lần gần nhất trong 7 ngày, và không hỏi câu sàng lọc lẫn xin phép ghi âm rõ ràng. Mình chưa hỏi lần nào bạn ấy **ghi mà quên không xem lại**, nên bỏ lỡ phần hậu quả/chi phí. Câu *"cậu đã từng thử công cụ gì khác... rồi không dùng nữa"* hơi dẫn dắt, và khi bạn ấy nói ghi 2 nơi (điện thoại + Obsidian) mình chưa đào sâu xem có bị lệch/phải chép qua lại không.
+3. **Lần sau sẽ thay đổi:** Mở đầu bằng câu xin phép ghi âm + câu sàng lọc 7 ngày, rồi hỏi thẳng *"lần gần nhất bạn ghi một việc mà sau đó không làm/quên là khi nào?"*; khi nghe tín hiệu như "lúc rảnh mới mở lại" hay "ghi 2 nơi" thì hỏi tiếp *"rồi sao nữa / lần gần nhất chuyện đó gây ra gì?"*; và kéo buổi phỏng vấn dài hơn 3 phút để đủ khai thác hậu quả.
 
 ### Lê Tuấn Đạt - 2A202603949
 1. **Điều mới nhận ra:** Trước khi hỏi mình nghĩ người dùng quên việc vì ghi chú chung chung trong app Notes, nhưng thực tế tình huống trễ hạn nặng nhất lại đến từ **ảnh chụp màn hình tin nhắn nhóm Zalo** bị chìm giữa ảnh slide; còn khi không quá vội thì họ tự xoay xở rất gọn bằng combo Zalo + báo thức điện thoại.
