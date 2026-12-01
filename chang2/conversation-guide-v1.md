@@ -73,4 +73,4 @@
 | --- | --- | --- | --- |
 | Lê Tuấn Đạt | 2A202603949 | Minh *(bạn ngoài nhóm — đã hoàn thành)* | [2A202603949-notes.md](../interview/2A202603949-notes.md) |
 | Đỗ Thanh Mai | 2A202603862 | *(Điền tên/mô tả người được phỏng vấn)* | `interview/2A202603862-notes.md` |
-| Nguyễn Thành Tâm | 2A202603933 | *(Điền tên/mô tả người được phỏng vấn)* | `interview/2A202603933-notes.md` |
+| Nguyễn Thành Tâm | 2A202603933 | Trịnh Gia Huy (`2A202603924` — đã hoàn thành) | [2A202603933-notes.md](../interview/2A202603933-notes.md) |

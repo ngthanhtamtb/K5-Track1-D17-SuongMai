@@ -93,7 +93,7 @@
 | Minh *(phỏng vấn bởi Lê Tuấn Đạt `2A202603949`)* | *"Tối thứ Sáu tầm 8 giờ 40, mình mở laptop ra làm việc khác, thấy file bài trên màn hình mới nhớ là chưa nộp... Tầm 7–8 phút. Lâu nhất là đoạn lướt ảnh. Mấy tấm nhìn giống nhau nên mình phải bấm vào từng tấm để đọc... Lúc gửi xong là 9 giờ 06. Hệ thống báo nộp muộn."* | Khi đang vội, Minh chỉ kịp chụp màn hình tin nhắn Zalo rồi quên bẵng không xem lại; ảnh bị chìm giữa ảnh slide làm mất 7–8 phút tìm và gây hậu quả thật (trễ deadline 6 phút). | **Ủng hộ Giả thuyết A** (đầu việc lưu vội bằng ảnh chụp bị chìm, không rà lại và gây trễ việc). |
 | Minh *(phỏng vấn bởi Lê Tuấn Đạt `2A202603949`)* | *"Hôm Chủ nhật mình tự nhắn vào Zalo để nhớ đóng tiền điện. Sau đó mình đặt thêm báo thức lúc 7 giờ tối... mình đặt tên là 'đóng tiền điện'. Tin nhắn Zalo thì mình chỉ để mã khách hàng thôi."* | Khi không quá vội, Minh tự xoay xở hiệu quả bằng cách tách nơi lưu dữ liệu (Zalo) và công cụ nhắc giờ (báo thức điện thoại), không cần app ghi chú riêng. | **Ủng hộ 1 phần Giả thuyết B** (việc rải ở Zalo + báo thức; tự xoay xở được khi kịp đặt nhắc). |
 | *(Interview 2 — Đỗ Thanh Mai)* | "..." | ... | ... |
-| *(Interview 3 — Nguyễn Thành Tâm)* | "..." | ... | ... |
+| Trịnh Gia Huy `2A202603924` *(phỏng vấn bởi Nguyễn Thành Tâm `2A202603933`)* | *"Thường thì mình không mất nhiều thời gian lắm bởi vì nó sẽ hiển thị theo từng ngày."* / *"Có, bởi vì khi công việc nó... task nó kéo dài từng ngày ấy. Mình không note kỹ là mình hay thường bị quên hoặc bị miss các task."* | Người tham gia tìm lại trong "Tin nhắn của tôi" (Zalo/Messenger) rất nhanh nhờ hiển thị theo ngày, nhưng vẫn bị miss task khi task kéo dài qua nhiều ngày do note sơ sài và lên Google Calendar *"theo cảm hứng"*. | **Bác bỏ 1 phần A, ủng hộ 1 phần B** (không khó tìm tin nhắn; việc phân tán sang Docs/Track doc/Calendar và bị miss vì task dài ngày + note thiếu chi tiết). |
 
 ### Các insight chính (1–3 insight)
 1. **Insight 1:** *(Điền sau khi đối chiếu ít nhất 2 cuộc phỏng vấn, kèm trích dẫn nguyên văn)*
@@ -120,9 +120,9 @@
 3. **Lần sau sẽ thay đổi:** Luôn kiểm tra thiết bị ghi âm trước khi bắt đầu phỏng vấn, và hỏi thêm 1–2 câu đào sâu về thói quen cuối ngày cũng như tần suất chụp màn hình bị trôi trong tuần để kiểm chứng rõ hơn Giả thuyết A vs B.
 
 ### Nguyễn Thành Tâm - 2A202603933
-1. **Điều mới nhận ra:** ...
-2. **Chỗ đã dẫn dắt / bỏ lỡ tín hiệu:** ...
-3. **Lần sau sẽ thay đổi:** ...
+1. **Điều mới nhận ra:** Người được phỏng vấn tìm lại tin nhắn tự gửi ("Tin nhắn của tôi" trên Zalo/Messenger) **không hề mất nhiều thời gian** vì nó hiển thị theo từng ngày — điều này trái với giả định ban đầu là user tốn công lục tìm. Tuy nhiên, họ vẫn bị quên/miss task khi **task kéo dài qua nhiều ngày**, do lúc ghi nhanh vào tin nhắn viết quá sơ sài và lên Google Calendar cuối tuần/tối *"theo cảm hứng"*.
+2. **Chỗ đã dẫn dắt / bỏ lỡ tín hiệu:** Mình hỏi nhiều theo thói quen chung (*"bạn thường làm cách nào..."*) thay vì neo vào **1 sự kiện cụ thể trong 7 ngày gần nhất** (*"Lần gần nhất..."*), và chưa có câu sàng lọc 7 ngày ở đầu buổi. Khi họ nói *"hay thường bị quên hoặc bị miss các task"* (`04:19`), mình chưa đào sâu hậu quả cụ thể của lần miss đó mà chuyển ngay sang hỏi giải pháp (*"bạn đã có giải pháp nào để cải thiện chưa?"*).
+3. **Lần sau sẽ thay đổi:** Bắt buộc hỏi câu sàng lọc 7 ngày và neo thẳng vào **"lần gần nhất bị miss task"** ngay sau câu mở đầu; khi nghe thấy tín hiệu *"quên/miss task"* sẽ hỏi tiếp *"lần gần nhất đó là khi nào, kéo theo hậu quả gì"* thay vì hỏi ý kiến về giải pháp.
 
 ---
 
