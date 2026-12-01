@@ -36,18 +36,18 @@
 | Thực tế không có thói quen xem lại ghi chú cuối ngày dù vẫn ghi nhiều mẩu trong ngày. | Việc bị quên nằm ở nhóm chat/Zalo người khác/email chứ không nằm trong ghi chú cá nhân. |
 | Mong muốn/thử nhiều cách xoay xở để tách việc ra khỏi ghi chú thường nhưng vẫn bất tiện. | Đã có cách xoay xở ổn (ghim, báo thức, lịch) hoặc thấy nhắc dồn vào buổi tối gây phiền/không cần thiết. |
 
-### 5 hướng giải pháp brainstorm (để sang một bên trong lúc phỏng vấn)
-1. *(Không dùng AI)* Nút đánh dấu "việc cần làm" 1 chạm ngay tại lúc ghi hoặc chụp màn hình để tách sẵn sang 1 tab riêng.
-2. *(Không dùng AI)* Quy ước ký hiệu/hashtag thủ công (vd: `#todo`) kèm bộ lọc nhanh.
-3. *(Không dùng AI)* Nhắc nhẹ cố định cuối ngày để người dùng tự lướt lại các ghi chú mới trong ngày (1–2 phút) và tự ghim việc quan trọng.
-4. Tự động đọc ghi chú mỗi tối bằng AI, trích việc cần làm, đoán hạn chót và đặt nhắc việc (hướng directive gốc).
-5. Tự động phát hiện đầu việc ngay tại thời điểm ghi/chụp (realtime) và hỏi xác nhận đặt nhắc ngay thay vì đợi đến cuối ngày.
+### 5 hướng giải pháp brainstorm (Solution Parking Lot — để sang một bên khi phỏng vấn)
+1. *(Không dùng AI)* Nút đánh dấu "việc cần làm" 1 chạm ngay lúc ghi hoặc chụp màn hình để tách sẵn sang 1 tab riêng.
+2. *(Không dùng AI)* Quy ước ký hiệu/hashtag thủ công (vd: `#todo`, `@mai`) kèm bộ lọc nhanh.
+3. *(Không dùng AI)* Màn hình "Inbox cuối ngày" lúc 20:00 gom mọi ghi chú/ảnh mới trong ngày để người dùng tự vuốt chọn giữ lại việc cần làm (1–2 phút).
+4. *(Dùng AI — Directive gốc)* Mỗi tối AI tự động đọc ghi chú mới (chữ/ảnh/thoại), trích xuất việc cần làm, đoán hạn chót, gom thành danh sách và đặt nhắc việc.
+5. *(Dùng AI)* Phát hiện đầu việc ngay tại thời điểm ghi/chụp (realtime) và hỏi xác nhận đặt nhắc ngay thay vì đợi đến cuối ngày.
 
 ---
 
 ## 3. Conversation Guide phiên bản cuối
 
-*(Hỏi về hành vi quá khứ trong 7 ngày gần đây, không lộ solution, không hỏi ý kiến/dự đoán tương lai)*
+*(Hỏi về hành vi quá khứ trong 7 ngày gần đây, không lộ solution, không hỏi ý kiến/dự đoán tương lai; xem thêm bản nháp v1 có checklist & phân công tại [chang2/conversation-guide-v1.md](chang2/conversation-guide-v1.md))*
 
 ### Tiêu chí tuyển & câu sàng lọc
 - **Tiêu chí:** Trong 7 ngày gần đây đã ghi nhanh ít nhất 1 việc cần làm (bằng app ghi chú, ảnh chụp màn hình hoặc tin nhắn tự gửi) rồi sau đó phải quay lại tìm.
@@ -131,3 +131,4 @@
 | Thành viên sử dụng | AI đã giúp gì | Điểm sai / hời hợt | Nhóm đã tự sửa thế nào |
 | --- | --- | --- | --- |
 | Lê Tuấn Đạt (`2A202603949`) | Rà soát cấu trúc repo đối chiếu đề bài (phát hiện `README.md` thiếu mục `Insight Summary`); gợi ý khung Chặng 1 (chuỗi Solution → Evidence, 2 giả thuyết pain cạnh tranh, 5 hướng giải pháp có cả hướng không dùng AI) và khung Conversation Guide Chặng 2 không làm lộ solution. | Bản nháp ban đầu còn diễn đạt dài dòng kiểu sách giáo khoa, để lại nhiều dòng ghi chú mẫu thay vì nội dung gọn sát thực tế, và khoanh nhóm đối tượng còn hơi rộng. | Cắt bỏ các câu diễn giải thừa, rà lại để câu hỏi ngắn gọn tự nhiên hơn khi hỏi trực tiếp và tự đối chiếu lại với bối cảnh Case 5 của nhóm. |
+| Nguyễn Thành Tâm (`2A202603933`) | Khởi tạo cấu trúc repo, soạn chi tiết Chặng 1 (`chang1/problem-hypothesis.md`) và Chặng 2 (`chang2/conversation-guide-v1.md`), hợp nhất bản thảo giữa các thành viên. | Một số chỗ diễn đạt ban đầu hơi nặng về "bỏ sót cam kết" và tách riêng 2 nhánh giả thuyết chưa nhấn mạnh yếu tố việc nằm ngoài app ghi chú (Zalo/ảnh chụp). | Sửa trực tiếp câu chốt thành *"dẫn đến tốn công sức tìm hoặc bỏ sót"* và hợp nhất với bản phân tích thực tế của nhóm vào `README.md`. |
